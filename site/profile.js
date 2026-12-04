@@ -17,7 +17,7 @@ window.PROFILE = {
   timezone: "America/New_York",
   status: "Looking for Summer 2027 internship",
   bio:
-    "I develop AI methods for biomedical science, working with omics data such as spatial transcriptomics and with cell segmentation for tissue imaging. My dissertation research focuses on neurodegeneration, specifically Alzheimer's disease. I also work on uncertainty quantification, and I am eager to explore a wide range of problems in AI for health.",
+    "I develop statistical methods for generative AI, with a focus on uncertainty quantification and rigorous benchmarking. For applications of AI, I am especially interested in science in biology and health, from spatial omics and tissue imaging to Alzheimer's disease.",
   photo: "assets/before_the_sphinx.jpg",
   photoLabel: "before_the_sphinx.jpg",
   email: "liangyou03@pitt.edu",
