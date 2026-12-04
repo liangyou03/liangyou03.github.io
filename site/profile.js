@@ -17,7 +17,7 @@ window.PROFILE = {
   timezone: "America/New_York",
   status: "Looking for Summer 2027 internship",
   bio:
-    "I develop statistical methods for generative AI, with a focus on uncertainty quantification and rigorous benchmarking. For applications of AI, I am especially interested in science in biology and health, from spatial omics and tissue imaging to Alzheimer's disease.",
+    "I develop statistical methods for generative AI, with a focus on uncertainty quantification and rigorous benchmarking. On the application side, I am especially interested in AI for science in biology and health, from spatial omics and tissue imaging to Alzheimer's disease.",
   photo: "assets/before_the_sphinx.jpg",
   photoLabel: "before_the_sphinx.jpg",
   email: "liangyou03@pitt.edu",
