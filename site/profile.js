@@ -15,7 +15,7 @@ window.PROFILE = {
   affiliation: "University of Pittsburgh",
   location: "Pittsburgh, PA",
   timezone: "America/New_York",
-  status: "Open to collaborations",
+  status: "Looking for Summer 2027 internship",
   bio:
     "I develop AI methods for biomedical science, working with omics data such as spatial transcriptomics and with cell segmentation for tissue imaging. My dissertation research focuses on neurodegeneration, specifically Alzheimer's disease. I also work on uncertainty quantification, and I am eager to explore a wide range of problems in AI for health.",
   photo: "assets/before_the_sphinx.jpg",
