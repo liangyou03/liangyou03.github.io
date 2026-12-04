@@ -47,6 +47,20 @@ window.PROFILE = {
   publications: [
     {
       authors: [
+        { name: "L. You", self: true, corresponding: true },
+        { name: "J. Hu" },
+        { name: "Z. Zhou" },
+        { name: "C. Wu" },
+        { name: "D. Zhu" },
+        { name: "Z. Wang" },
+        { name: "C. Xie" },
+      ],
+      title: "StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents",
+      venue: "AAAI 2027 Main Technical Track (accepted)",
+      links: {},
+    },
+    {
+      authors: [
         { name: "L. You", self: true },
         { name: "J. L. Durbin" },
         { name: "G. Meng" },
