@@ -20,9 +20,11 @@ const external = (element, url) => {
 };
 const rich = (text) =>
   text.split(/\*\*(.+?)\*\*/).map((part, index) => (index % 2 ? make("strong", "", part) : part));
-const when = (date, upcoming) => {
+const today = new Date().toLocaleDateString("en-CA").replaceAll("-", ".");
+const isUpcoming = (date) => /^\d{4}\.\d{2}\.\d{2}$/.test(date) && date >= today;
+const when = (date) => {
   const element = make("span", "when", date);
-  if (upcoming) element.append(make("em", "", "upcoming"));
+  if (isUpcoming(date)) element.append(make("em", "", "upcoming"));
   return element;
 };
 
@@ -68,7 +70,7 @@ byId("news-list").replaceChildren(
     const text = make("p", "news-text");
     if (item.url) text.append(external(make("a"), item.url));
     (text.firstChild || text).append(...rich(item.text));
-    row.append(when(item.date, item.upcoming), text);
+    row.append(when(item.date), text);
     return row;
   }),
 );

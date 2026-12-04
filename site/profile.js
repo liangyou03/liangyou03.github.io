@@ -2,7 +2,7 @@
  * EDIT THIS FILE ONLY.
  * 修改引号里的文字即可；数组中增删整项即可调整履历。
  * publications[].links 里留空或删掉的项不会显示。
- * news 文本里用 **文字** 可以加粗。
+ * news 文本里用 **文字** 可以加粗；日期写成 YYYY.MM.DD 且还没到时，会自动标 upcoming。
  */
 window.PROFILE = {
   name: "Liang You",
@@ -32,7 +32,6 @@ window.PROFILE = {
     {
       date: "2026.10.27",
       text: "Workshop on fine-tuning foundation models for cell segmentation, hosted by Pitt CRCD and **NVIDIA**.",
-      upcoming: true,
     },
     {
       date: "2026.09",
