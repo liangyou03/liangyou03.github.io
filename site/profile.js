@@ -35,6 +35,10 @@ window.PROFILE = {
       text: "SimplexUQ accepted to NeurIPS 2026.",
     },
     {
+      date: "2026.08",
+      text: "Received the **Best Ph.D. Qualifying Exam Performance Award** at the University of Pittsburgh.",
+    },
+    {
       date: "2026.07",
       text: "Travel award for the ICML 2026 Workshop on Structured Data for Health.",
     },
