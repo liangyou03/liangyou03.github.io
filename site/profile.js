@@ -26,6 +26,10 @@ window.PROFILE = {
 
   news: [
     {
+      date: "2026.12",
+      text: "StatValidBench accepted to the **AAAI 2027 Main Technical Track**.",
+    },
+    {
       date: "2026.10.27",
       text: "Workshop on fine-tuning foundation models for cell segmentation, hosted by Pitt CRCD and **NVIDIA**.",
       upcoming: true,
